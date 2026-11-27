@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-11-28T02:41:23.268288+08:00",
+  "python": "3.12.16",
+  "manifest": "models/latest_bert_run.json",
+  "before_counts": {
+    "raw_reviews": 62774,
+    "reviews": 62702,
+    "predictions": 56433,
+    "annotations": 0
+  },
+  "after_counts": {
+    "raw_reviews": 62774,
+    "reviews": 62702,
+    "predictions": 56433,
+    "annotations": 0
+  },
+  "checks": [
+    {
+      "check": "tests",
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 59.611
+    },
+    {
+      "check": "dependencies",
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 0.887
+    },
+    {
+      "check": "types",
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 1.275
+    },
+    {
+      "check": "import_idempotency",
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 1.868
+    },
+    {
+      "check": "cleaning_reproducibility",
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 5.612
+    },
+    {
+      "check": "validation_evaluation",
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 69.01
+    },
+    {
+      "check": "test_evaluation",
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 119.837
+    },
+    {
+      "check": "sql_report",
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 22.238
+    },
+    {
+      "check": "business_row_counts_unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "artifact_hash_bert",
+      "status": "PASS"
+    },
+    {
+      "check": "artifact_hash_tfidf_lr",
+      "status": "PASS"
+    },
+    {
+      "check": "artifact_hash_majority",
+      "status": "PASS"
+    },
+    {
+      "check": "isolated_test_schemas_removed",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

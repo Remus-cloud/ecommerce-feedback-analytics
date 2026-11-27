@@ -1,0 +1,35 @@
+{
+  "model_id": 2,
+  "version_name": "majority_20261126T181956Z_d5c1932d",
+  "data_version": "reviews_v1_ba7e1292dcabb5e3",
+  "split": "test",
+  "sample_count": 9406,
+  "accuracy": 0.5054220710184988,
+  "precision_positive": 0.5054220710184988,
+  "recall_positive": 1.0,
+  "macro_f1": 0.33573446327683615,
+  "tn": 0,
+  "fp": 4652,
+  "fn": 0,
+  "tp": 4754,
+  "confusion_matrix": [
+    [
+      0,
+      4652
+    ],
+    [
+      0,
+      4754
+    ]
+  ],
+  "confusion_matrix_order": {
+    "rows_actual": [
+      0,
+      1
+    ],
+    "columns_predicted": [
+      0,
+      1
+    ]
+  }
+}

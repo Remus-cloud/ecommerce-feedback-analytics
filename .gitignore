@@ -1,0 +1,15 @@
+.conda/
+.env
+__pycache__/
+.pytest_cache/
+data/raw/
+models/
+.cache/
+
+reports/acceptance/*.log
+
+reports/acceptance/server*.json
+.pytest_tmp/
+
+# Full comment exports can be regenerated locally.
+reports/cleaning_audit_*.csv

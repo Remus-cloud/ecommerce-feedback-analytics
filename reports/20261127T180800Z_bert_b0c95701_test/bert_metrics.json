@@ -1,0 +1,35 @@
+{
+  "model_id": 3,
+  "version_name": "bert_20261127T180800Z_bert_b0c95701",
+  "data_version": "reviews_v1_ba7e1292dcabb5e3",
+  "split": "test",
+  "sample_count": 9406,
+  "accuracy": 0.9469487561131192,
+  "precision_positive": 0.9514109908762995,
+  "recall_positive": 0.9432057214976861,
+  "macro_f1": 0.9469465247843838,
+  "tn": 4423,
+  "fp": 229,
+  "fn": 270,
+  "tp": 4484,
+  "confusion_matrix": [
+    [
+      4423,
+      229
+    ],
+    [
+      270,
+      4484
+    ]
+  ],
+  "confusion_matrix_order": {
+    "rows_actual": [
+      0,
+      1
+    ],
+    "columns_predicted": [
+      0,
+      1
+    ]
+  }
+}

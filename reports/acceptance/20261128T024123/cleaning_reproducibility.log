@@ -1,0 +1,22 @@
+数据版本：reviews_v1_ba7e1292dcabb5e3
+原始记录：62774 条
+保留样本：62702 条
+排除记录：72 条
+本次新增整理后样本：0 条
+该版本已存在且内容一致，已复用，没有重复写入。
+
+清洗结果：
+result
+kept              62702
+label_conflict       36
+duplicate_text       35
+empty_text            1
+
+数据划分：
+dataset_split
+train         43891
+test           9406
+validation     9405
+
+逐条审计报告：F:\AI_related_programs\ecommerce-feedback-analytics\reports\cleaning_audit_reviews_v1_ba7e1292dcabb5e3.csv
+汇总报告：F:\AI_related_programs\ecommerce-feedback-analytics\reports\cleaning_summary_reviews_v1_ba7e1292dcabb5e3.json

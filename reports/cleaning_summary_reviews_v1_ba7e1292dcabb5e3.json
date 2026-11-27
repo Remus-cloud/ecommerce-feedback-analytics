@@ -1,0 +1,393 @@
+{
+  "data_version": "reviews_v1_ba7e1292dcabb5e3",
+  "config": {
+    "source_sha256": "f6c5b724122d8547b700ac4524898eb7e28abbee63f798e95a8faa408829afdb",
+    "pipeline_revision": "1",
+    "normalization": "NFKC_and_whitespace",
+    "deduplication": "text_hash_keep_first_source_row",
+    "seed": 42,
+    "split_ratios": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "pandas_version": "3.1.1",
+    "sklearn_version": "1.9.1"
+  },
+  "raw_rows": 62774,
+  "kept_rows": 62702,
+  "excluded_rows": 72,
+  "results": {
+    "kept": 62702,
+    "label_conflict": 36,
+    "duplicate_text": 35,
+    "empty_text": 1
+  },
+  "split_counts": {
+    "train": 43891,
+    "test": 9406,
+    "validation": 9405
+  },
+  "category_label_split_counts": [
+    {
+      "category": "书籍",
+      "label": 0,
+      "dataset_split": "test",
+      "count": 262
+    },
+    {
+      "category": "书籍",
+      "label": 0,
+      "dataset_split": "train",
+      "count": 1226
+    },
+    {
+      "category": "书籍",
+      "label": 0,
+      "dataset_split": "validation",
+      "count": 263
+    },
+    {
+      "category": "书籍",
+      "label": 1,
+      "dataset_split": "test",
+      "count": 315
+    },
+    {
+      "category": "书籍",
+      "label": 1,
+      "dataset_split": "train",
+      "count": 1470
+    },
+    {
+      "category": "书籍",
+      "label": 1,
+      "dataset_split": "validation",
+      "count": 315
+    },
+    {
+      "category": "平板",
+      "label": 0,
+      "dataset_split": "test",
+      "count": 750
+    },
+    {
+      "category": "平板",
+      "label": 0,
+      "dataset_split": "train",
+      "count": 3500
+    },
+    {
+      "category": "平板",
+      "label": 0,
+      "dataset_split": "validation",
+      "count": 750
+    },
+    {
+      "category": "平板",
+      "label": 1,
+      "dataset_split": "test",
+      "count": 750
+    },
+    {
+      "category": "平板",
+      "label": 1,
+      "dataset_split": "train",
+      "count": 3499
+    },
+    {
+      "category": "平板",
+      "label": 1,
+      "dataset_split": "validation",
+      "count": 750
+    },
+    {
+      "category": "手机",
+      "label": 0,
+      "dataset_split": "test",
+      "count": 173
+    },
+    {
+      "category": "手机",
+      "label": 0,
+      "dataset_split": "train",
+      "count": 811
+    },
+    {
+      "category": "手机",
+      "label": 0,
+      "dataset_split": "validation",
+      "count": 174
+    },
+    {
+      "category": "手机",
+      "label": 1,
+      "dataset_split": "test",
+      "count": 175
+    },
+    {
+      "category": "手机",
+      "label": 1,
+      "dataset_split": "train",
+      "count": 815
+    },
+    {
+      "category": "手机",
+      "label": 1,
+      "dataset_split": "validation",
+      "count": 175
+    },
+    {
+      "category": "水果",
+      "label": 0,
+      "dataset_split": "test",
+      "count": 750
+    },
+    {
+      "category": "水果",
+      "label": 0,
+      "dataset_split": "train",
+      "count": 3498
+    },
+    {
+      "category": "水果",
+      "label": 0,
+      "dataset_split": "validation",
+      "count": 749
+    },
+    {
+      "category": "水果",
+      "label": 1,
+      "dataset_split": "test",
+      "count": 749
+    },
+    {
+      "category": "水果",
+      "label": 1,
+      "dataset_split": "train",
+      "count": 3495
+    },
+    {
+      "category": "水果",
+      "label": 1,
+      "dataset_split": "validation",
+      "count": 749
+    },
+    {
+      "category": "洗发水",
+      "label": 0,
+      "dataset_split": "test",
+      "count": 749
+    },
+    {
+      "category": "洗发水",
+      "label": 0,
+      "dataset_split": "train",
+      "count": 3496
+    },
+    {
+      "category": "洗发水",
+      "label": 0,
+      "dataset_split": "validation",
+      "count": 749
+    },
+    {
+      "category": "洗发水",
+      "label": 1,
+      "dataset_split": "test",
+      "count": 749
+    },
+    {
+      "category": "洗发水",
+      "label": 1,
+      "dataset_split": "train",
+      "count": 3494
+    },
+    {
+      "category": "洗发水",
+      "label": 1,
+      "dataset_split": "validation",
+      "count": 748
+    },
+    {
+      "category": "热水器",
+      "label": 0,
+      "dataset_split": "test",
+      "count": 15
+    },
+    {
+      "category": "热水器",
+      "label": 0,
+      "dataset_split": "train",
+      "count": 70
+    },
+    {
+      "category": "热水器",
+      "label": 0,
+      "dataset_split": "validation",
+      "count": 15
+    },
+    {
+      "category": "热水器",
+      "label": 1,
+      "dataset_split": "test",
+      "count": 71
+    },
+    {
+      "category": "热水器",
+      "label": 1,
+      "dataset_split": "train",
+      "count": 331
+    },
+    {
+      "category": "热水器",
+      "label": 1,
+      "dataset_split": "validation",
+      "count": 71
+    },
+    {
+      "category": "蒙牛",
+      "label": 0,
+      "dataset_split": "test",
+      "count": 156
+    },
+    {
+      "category": "蒙牛",
+      "label": 0,
+      "dataset_split": "train",
+      "count": 728
+    },
+    {
+      "category": "蒙牛",
+      "label": 0,
+      "dataset_split": "validation",
+      "count": 156
+    },
+    {
+      "category": "蒙牛",
+      "label": 1,
+      "dataset_split": "test",
+      "count": 149
+    },
+    {
+      "category": "蒙牛",
+      "label": 1,
+      "dataset_split": "train",
+      "count": 694
+    },
+    {
+      "category": "蒙牛",
+      "label": 1,
+      "dataset_split": "validation",
+      "count": 149
+    },
+    {
+      "category": "衣服",
+      "label": 0,
+      "dataset_split": "test",
+      "count": 749
+    },
+    {
+      "category": "衣服",
+      "label": 0,
+      "dataset_split": "train",
+      "count": 3494
+    },
+    {
+      "category": "衣服",
+      "label": 0,
+      "dataset_split": "validation",
+      "count": 748
+    },
+    {
+      "category": "衣服",
+      "label": 1,
+      "dataset_split": "test",
+      "count": 748
+    },
+    {
+      "category": "衣服",
+      "label": 1,
+      "dataset_split": "train",
+      "count": 3490
+    },
+    {
+      "category": "衣服",
+      "label": 1,
+      "dataset_split": "validation",
+      "count": 748
+    },
+    {
+      "category": "计算机",
+      "label": 0,
+      "dataset_split": "test",
+      "count": 298
+    },
+    {
+      "category": "计算机",
+      "label": 0,
+      "dataset_split": "train",
+      "count": 1391
+    },
+    {
+      "category": "计算机",
+      "label": 0,
+      "dataset_split": "validation",
+      "count": 298
+    },
+    {
+      "category": "计算机",
+      "label": 1,
+      "dataset_split": "test",
+      "count": 298
+    },
+    {
+      "category": "计算机",
+      "label": 1,
+      "dataset_split": "train",
+      "count": 1391
+    },
+    {
+      "category": "计算机",
+      "label": 1,
+      "dataset_split": "validation",
+      "count": 298
+    },
+    {
+      "category": "酒店",
+      "label": 0,
+      "dataset_split": "test",
+      "count": 750
+    },
+    {
+      "category": "酒店",
+      "label": 0,
+      "dataset_split": "train",
+      "count": 3498
+    },
+    {
+      "category": "酒店",
+      "label": 0,
+      "dataset_split": "validation",
+      "count": 750
+    },
+    {
+      "category": "酒店",
+      "label": 1,
+      "dataset_split": "test",
+      "count": 750
+    },
+    {
+      "category": "酒店",
+      "label": 1,
+      "dataset_split": "train",
+      "count": 3500
+    },
+    {
+      "category": "酒店",
+      "label": 1,
+      "dataset_split": "validation",
+      "count": 750
+    }
+  ]
+}

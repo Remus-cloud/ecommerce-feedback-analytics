@@ -1,0 +1,35 @@
+{
+  "model_id": 1,
+  "version_name": "tfidf_lr_20261126T181956Z_d5c1932d",
+  "data_version": "reviews_v1_ba7e1292dcabb5e3",
+  "split": "test",
+  "sample_count": 9406,
+  "accuracy": 0.9322772698277695,
+  "precision_positive": 0.9376993408462684,
+  "recall_positive": 0.9276398822044594,
+  "macro_f1": 0.93227527879857,
+  "tn": 4359,
+  "fp": 293,
+  "fn": 344,
+  "tp": 4410,
+  "confusion_matrix": [
+    [
+      4359,
+      293
+    ],
+    [
+      344,
+      4410
+    ]
+  ],
+  "confusion_matrix_order": {
+    "rows_actual": [
+      0,
+      1
+    ],
+    "columns_predicted": [
+      0,
+      1
+    ]
+  }
+}

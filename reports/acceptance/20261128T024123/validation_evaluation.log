@@ -1,0 +1,23 @@
+数据版本：reviews_v1_ba7e1292dcabb5e3
+评估集合：validation
+样本数量：9405
+
+bert_20261127T180800Z_bert_b0c95701
+Accuracy=0.9497，Macro-F1=0.9497
+本次新增预测：0 条；数据库核对通过。
+
+tfidf_lr_20261126T181956Z_d5c1932d
+Accuracy=0.9378，Macro-F1=0.9378
+本次新增预测：0 条；数据库核对通过。
+
+majority_20261126T181956Z_d5c1932d
+Accuracy=0.5054，Macro-F1=0.3357
+本次新增预测：0 条；数据库核对通过。
+
+模型比较：
+                       version_name  sample_count  accuracy  precision_positive  recall_positive  macro_f1
+bert_20261127T180800Z_bert_b0c95701          9405  0.949708            0.951477         0.948874  0.949703
+ tfidf_lr_20261126T181956Z_d5c1932d          9405  0.937799            0.944919         0.931201  0.937798
+ majority_20261126T181956Z_d5c1932d          9405  0.505369            0.505369         1.000000  0.335711
+
+报告目录：F:\AI_related_programs\ecommerce-feedback-analytics\reports\20261127T180800Z_bert_b0c95701_validation
